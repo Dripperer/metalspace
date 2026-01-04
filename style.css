@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    font-family: monospace;
+    color: #eaeaea;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+textarea, input {
+    width: 100%;
+    background: #111;
+    color: #eee;
+    border: none;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+canvas {
+    background: #fff;
+    border-radius: 10px;
+    cursor: crosshair;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #6dd5ed;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}

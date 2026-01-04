@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Mental Space</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🪐 Mental Space</h1>
+    <p>Scrivi. Disegna. Respira.</p>
+
+    <input id="word" placeholder="Parola del giorno">
+
+    <textarea id="notes" placeholder="Scrivi quello che vuoi..."></textarea>
+
+    <canvas id="canvas" width="400" height="200"></canvas>
+    <button onclick="clearCanvas()">Pulisci disegno</button>
+
+    <button onclick="save()">Salva giornata</button>
+
+    <h2>📊 Archivio</h2>
+    <pre id="output"></pre>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
